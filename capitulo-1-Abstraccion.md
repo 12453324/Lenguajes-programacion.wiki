@@ -1,3 +1,9 @@
+Método: verbos/acciones
+
+débil: por métodos
+mediana: agregación 
+fuerte: por herencia
+
 Abstracción: delimita el problema en necesario para resolverlo únicamente
 
 1. delimitar objetos, atributos y comportamientos
